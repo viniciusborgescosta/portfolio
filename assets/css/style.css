@@ -270,6 +270,25 @@ h3 {
     text-align: center;
 }
 
+.textosimulacao {
+    text-align: center;
+}
+
+.textosimulacao p {
+    text-align: center; 
+    padding: 30px; 
+    margin-bottom: -30px;
+}
+
+.textosimulacao a {
+    color: white; 
+    text-decoration: none;
+}
+
+.textosimulacao a:hover {
+    color: aqua;
+}
+
 /* Cursos */
 .cursos {
     padding: 30px;
