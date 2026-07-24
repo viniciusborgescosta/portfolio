@@ -237,9 +237,15 @@ h3 {
 
 .cards {
     display: flex;
-    justify-content: center;
-    gap: 100px;
+    flex-direction: column;
+    align-items: center;
+    gap: 50px;
     padding: 20px;
+}
+
+.cards span {
+    display: flex;
+    gap: 50px;
 }
 
 .card {
@@ -253,6 +259,16 @@ h3 {
 .card:hover {
     transform: scale(1.01);
     cursor: pointer;
+}
+
+.card a {
+    color: white;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.card a:hover {
+    color: aqua;
 }
 
 .card h3 {
@@ -283,6 +299,7 @@ h3 {
 .textosimulacao a {
     color: white; 
     text-decoration: none;
+    transition: all 0.3s ease;
 }
 
 .textosimulacao a:hover {
@@ -490,6 +507,12 @@ footer {
 @media (min-width: 600px) and (max-width: 1473px) {
     ul {
         gap: 14px;
+    }
+}
+
+@media (max-width: 1700px) {
+    .cards span {
+        flex-direction: column;
     }
 }
 
