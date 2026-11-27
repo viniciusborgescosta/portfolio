@@ -1,0 +1,56 @@
+.divpresentation {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    gap: 20px;
+    padding: 20px 30px 20px 30px;
+}
+
+.presentationtext h2 {
+    text-align: center;
+    text-shadow: 0px 0px 10px rgba(255, 255, 255, 0.2);
+}
+
+.socialmedia {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.socialmedia img {
+    width: 30px;
+    border-radius: 5px;
+    background: transparent;
+    transition: all 0.3s ease;
+}
+
+.socialmedia img:hover {
+    cursor: pointer;
+    width: 34px;
+}
+
+.presentationimg {
+    text-align: center;
+} 
+
+.presentationimg img {
+    width: 40%;
+    border-radius: 360px;
+    border: 2px solid rgb(255, 255, 255);
+    box-shadow: 0px 0px 10px rgba(255, 255, 255, 0.3);
+    transition: all 0.3s ease;
+    animation-name: moveImg;
+    animation-duration: 2s;
+    animation-timing-function: ease-in-out;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+}
+
+.presentationimg img:hover {
+    border: 2px solid aqua;
+    box-shadow: 0px 0px 10px rgba(0, 255, 255, 0.3);
+    zoom: 1.05;
+    cursor: pointer;
+}

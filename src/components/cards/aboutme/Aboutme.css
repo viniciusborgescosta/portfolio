@@ -1,0 +1,70 @@
+.aboutme {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    gap: 20px;
+    padding: 20px 30px 20px 30px;
+}
+
+details {
+    text-align: justify;
+    transition: all 0.5s ease-out;
+    width: 80%;
+}
+
+details::details-content {
+    opacity: 0;
+    max-height: 0;
+    overflow: hidden;
+    /* transition: content-visibility 0.5s allow-discrete, opacity 0.5s, height 0.5s; */
+    transition: max-height 0.5s ease-out,
+                opacity 0.5s ease-out,
+                content-visibility 0.5s allow-discrete; 
+}
+
+details[open]::details-content {
+    opacity: 1;
+    max-height: 1000px;
+}
+
+details p {
+    margin-top: 20px;
+    text-indent: 12px;
+}
+
+.content-img {
+    justify-content: center;
+    text-align: center;
+    margin-top: 30px;
+    animation-name: moveImg;
+    animation-duration: 2s;
+    animation-timing-function: ease-in-out;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+}
+
+.content-img img {
+    width: 200px;
+    border-radius: 10px;
+    border: 2px solid aqua;
+    box-shadow: 0px 0px 10px rgba(0, 255, 255, 0.3);
+}
+
+summary {
+    list-style: none;
+    justify-self: center;
+    width: 10%;
+}
+
+summary h2 {
+    text-align: center;
+    font-size: 18px;
+    transition: all 0.3s ease;
+}
+
+summary:hover {
+    cursor: pointer;
+    color: aqua;
+}

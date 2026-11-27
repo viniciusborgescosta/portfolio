@@ -1,0 +1,28 @@
+.projects, .containerprojects, .project {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+}
+
+.project {
+    padding: 20px;
+    width: 800px;    
+    margin-bottom: 24px;
+}
+
+.projectimg {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.project a {
+    color: white;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.project a:hover {
+    color: aqua;
+}

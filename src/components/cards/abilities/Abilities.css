@@ -1,0 +1,32 @@
+.abilities {
+    padding: 30px;
+}
+
+.abilities h2 {
+    text-align: center;
+}
+
+.abilities-icons {
+    margin-top: 30px;
+    text-align: center;
+}
+
+.list {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    gap: 50px;
+}
+
+.list li {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.list li img {
+    width: 30px;
+}
