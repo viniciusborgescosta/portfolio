@@ -15,10 +15,35 @@ html, body, .app {
     min-height: 100vh;
     background: #0e0e0e;
     color: white;
+    scroll-behavior: smooth;
+    scroll-padding-top: 100px;
 }
 
 main {
     display: flex;
     padding-top: 100px;
     flex: 1;
+    margin-bottom: 20px;
+}
+
+@media (max-width: 1000px) {
+    html, body {
+        font-size: smaller;
+    }
+}
+
+@media (max-width: 600px) {
+    html, body {
+        font-size: x-small;
+    }
+}
+
+@keyframes moveImg {
+    0% {
+        transform: translate(0, -5px);
+    }
+
+    100% {
+        transform: translate(0, 5px);
+    }
 }

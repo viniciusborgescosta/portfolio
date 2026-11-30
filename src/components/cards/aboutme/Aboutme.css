@@ -60,11 +60,23 @@ summary {
 
 summary h2 {
     text-align: center;
+    justify-self: center;
     font-size: 18px;
     transition: all 0.3s ease;
+    text-wrap: nowrap;
 }
 
 summary:hover {
     cursor: pointer;
     color: aqua;
+}
+
+@media (max-width: 600px) {
+    summary h2 {
+        font-size: small;
+    }
+
+    .content-img img {
+        width: 100px;
+    }
 }

@@ -3,13 +3,23 @@
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    gap: 12px;
+    text-wrap: nowrap;
+    text-align: center;
+}
+
+.containerprojects {
+    gap: 32px;
+    padding: 20px;
 }
 
 .project {
-    padding: 20px;
     width: 800px;    
-    margin-bottom: 24px;
+    gap: 10px;
+    transition: all 0.3s ease;
+}
+
+.project:hover {
+    transform: scale(1.02);
 }
 
 .projectimg {
@@ -25,4 +35,29 @@
 
 .project a:hover {
     color: aqua;
+}
+
+@media (max-width: 1500px) {
+    .project {
+        width: 700px;
+    }
+}
+
+@media (max-width: 1000px) {
+    .project {
+        width: 500px;
+        text-wrap: auto;
+    }
+}
+
+@media (max-width: 600px) {
+    .project {
+        width: 300px;
+    }
+}
+
+@media (max-width: 400px) {
+    .project {
+        width: 250px;
+    }
 }

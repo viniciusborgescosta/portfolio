@@ -1,4 +1,7 @@
 .abilities {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
     padding: 30px;
 }
 
@@ -29,4 +32,24 @@
 
 .list li img {
     width: 30px;
+}
+
+@media (max-width: 1500px) {
+    .list {
+        gap: 20px;
+    }
+}
+
+@media (max-width: 1000px) {
+    .list {
+        flex-direction: column;
+        gap: 12px;
+        align-items: start;
+    }
+}
+
+@media (max-width: 600px) {
+    .list li img {
+        width: 25px;
+    }
 }

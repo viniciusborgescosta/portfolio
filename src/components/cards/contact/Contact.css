@@ -1,0 +1,18 @@
+.contact, .divcontact {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+}
+
+.contact {
+    flex-direction: column;
+}
+
+.divcontact {
+    flex-direction: row;
+}
+
+.divcontact img {
+    width: 30px;
+}

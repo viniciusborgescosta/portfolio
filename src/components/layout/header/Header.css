@@ -5,16 +5,18 @@
     position: fixed;
     width: 100%;
     height: 100px;
-    padding: 0px 30px 0px 30px;
     font-size: medium;
-    border-bottom: 2px solid white;
-    background: black;
-    box-shadow: 0px 0px 10px rgba(255, 255, 255, 0.3);
+    background: #0e0e0e;
     z-index: 1000;
+}
+
+.menu h1 {
+    margin-left: 30px;
 }
 
 .links {
     display: flex;
+    margin-right: 30px;
     gap: 12px;
 }
 
@@ -28,4 +30,27 @@
 
 .links a:hover {
     color: aqua;
+}
+
+@media (max-width: 1000px) {
+    .menu {
+        flex-direction: column;
+        font-size: small;
+    }
+
+    .menu h1 {
+        margin: 0;
+        margin-top: 20px;
+    }
+
+    .links {
+        margin: 0;
+        margin-bottom: 20px;
+    }
+}
+
+@media (max-width: 600px) {
+    .menu, .links a {
+        font-size: x-small;
+    }
 }

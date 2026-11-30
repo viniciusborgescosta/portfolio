@@ -14,7 +14,7 @@ import elipseproject2 from '@/assets/projects/elipseproject2.png';
 function Projects() {
     return (
         <div className='projects'>
-            <h2 style={{marginBottom: 14}}>PROJETOS</h2>
+            <h2>PROJETOS</h2>
 
             <div className='containerprojects'>
                 <h3 style={{color: 'aqua'}}>WEBSITES</h3>

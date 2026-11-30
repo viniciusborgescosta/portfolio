@@ -3,16 +3,29 @@ import Header from '@/components/layout/header/Header.jsx';
 import Home from '@/pages/home/Home.jsx';
 import Footer from '@/components/layout/footer/Footer.jsx';
 
-function App () {
+function App() {
+  const rolarParaSecao = (e, idSecao) => {
+    // Impede a alteração da URL
+    e.preventDefault();
+
+    const elemento = document.getElementById(idSecao);
+    if (elemento) {
+      elemento.scrollIntoView({ behavior: 'smooth' });
+    }
+  };
   return (
-    <div className='app'>
-      <Header/>
+    <div className='app' id='home'>
+      <Header 
+        rolarParaSecao={rolarParaSecao}
+      />
 
       <main>
-        <Home/>
+        <Home 
+          rolarParaSecao={rolarParaSecao}
+        />
       </main>
 
-      <Footer/>
+      <Footer />
     </div>
   )
 }

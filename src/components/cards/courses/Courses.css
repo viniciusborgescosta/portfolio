@@ -1,0 +1,64 @@
+.courses, .divcourses, .course {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+}
+
+.courses {
+    padding: 20px;
+}
+
+.courses, .course {
+    flex-direction: column;
+}
+
+.divcourses {
+    flex-wrap: wrap;
+    align-items: start;
+    gap: 32px;
+}
+
+.course {
+    width: 200px;
+}
+
+.course h3 {
+    text-align: center;
+}
+
+.courseimg {
+    width: 50px;
+}
+
+@media (max-width: 1500px) {
+    .course {
+        width: 150px;
+    }
+}
+
+@media (max-width: 1000px) {
+    .divcourses {
+        flex-direction: column;
+    }
+
+    .courseimg {
+        width: 45px;
+    }
+}
+
+@media (max-width: 600px) {
+    .course {
+        text-wrap: nowrap;
+    }
+
+    .courseimg {
+        width: 40px;
+    }
+}
+
+@media (max-width: 400px) {
+    .courseimg {
+        width: 35px;
+    }
+}

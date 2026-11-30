@@ -11,7 +11,7 @@ import instagram from '@/assets/icons/instagram.png';
 
 function Presentation() {
     return (
-        <div className="divpresentation">
+        <div className="presentation">
             <div className="presentationimg">
                 <img src={profilepicture} alt="Foto de perfil" title="Foto de perfil" />
             </div>
